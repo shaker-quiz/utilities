@@ -1,6 +1,7 @@
 export const Route = /** @type {const} */ ({
   'user': 'user',
   'user/password': 'user/password',
+  'user/chatapp_employee_id': 'user/chatapp_employee_id',
   'user/role': 'user/role',
   'user/city': 'user/city',
   'user/cities': 'user/cities',

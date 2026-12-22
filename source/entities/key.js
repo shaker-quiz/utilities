@@ -24,6 +24,7 @@ export const Key = /** @type {const} */ ({
   'export': 'export',
   'password': 'password',
   'vk_group_token': 'vk_group_token',
+  'chatapp_employee_id': 'chatapp_employee_id',
   'summary': 'summary',
   'mailing': 'mailing',
   'channel': 'channel',

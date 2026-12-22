@@ -633,6 +633,16 @@ export const Segments = /** @type {const} */ ([
     kind: 'Property',
   }),
   /** @type {const} */ ({
+    key: 'chatapp_employee_id',
+    alias: '',
+    cardinality: '1',
+    singular: 'chatapp_employee_id',
+    plural: 'chatapp_employee_ids',
+    service: null,
+    pattern: null,
+    kind: 'Property',
+  }),
+  /** @type {const} */ ({
     key: 'summary',
     alias: '',
     cardinality: '1',
