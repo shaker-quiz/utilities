@@ -4,6 +4,7 @@ export const RouteExcessiveCardinality = Object.freeze(
   /** @type {const} */ ({
     'user': '1',
     'user/password': '1/1',
+    'user/chatapp_employee_id': '1/1',
     'user/role': '1/1',
     'user/city': '1/1',
     'user/cities': '1/n',
@@ -138,6 +139,7 @@ export const RouteCardinality = Object.freeze(
   /** @type {const} */ ({
     'user': '1',
     'user/password': '1/1',
+    'user/chatapp_employee_id': '1/1',
     'user/role': '1/1',
     'user/city': '1/1',
     'user/cities': '1/n',
@@ -272,6 +274,7 @@ export const RoutePathname = Object.freeze(
   /** @type {const} */ ({
     'user': 'user/:user',
     'user/password': 'user/:user/password',
+    'user/chatapp_employee_id': 'user/:user/chatapp_employee_id',
     'user/role': 'user/:user/role/:role',
     'user/city': 'user/:user/city/:city',
     'user/cities': 'user/:user/cities',
@@ -408,6 +411,9 @@ export const RouteParameters = Object.freeze(
       ':user',
     ],
     'user/password': [
+      ':user',
+    ],
+    'user/chatapp_employee_id': [
       ':user',
     ],
     'user/role': [
@@ -775,6 +781,7 @@ export const PathnameRoute = Object.freeze(
   /** @type {const} */ ({
     'user/:user': 'user',
     'user/:user/password': 'user/password',
+    'user/:user/chatapp_employee_id': 'user/chatapp_employee_id',
     'user/:user/role/:role': 'user/role',
     'user/:user/city/:city': 'user/city',
     'user/:user/cities': 'user/cities',
@@ -911,6 +918,9 @@ export const PathnameParameters = Object.freeze(
       ':user',
     ],
     'user/:user/password': [
+      ':user',
+    ],
+    'user/:user/chatapp_employee_id': [
       ':user',
     ],
     'user/:user/role/:role': [
@@ -1304,6 +1314,7 @@ export const RouteBreakdown = Object.freeze(
   /** @type {const} */ ({
     'user': 'user',
     'user/password': 'user/password',
+    'user/chatapp_employee_id': 'user/chatapp_employee_id',
     'user/role': 'user/role',
     'user/city': 'user/city',
     'user/cities': 'user/cities',
@@ -1479,6 +1490,7 @@ export const RouteRelation = Object.freeze(
   /** @type {const} */ ({
     'user': 'user',
     'user/password': 'user/password',
+    'user/chatapp_employee_id': 'user/chatapp_employee_id',
     'user/role': 'user/role',
     'user/city': 'user/city',
     'user/cities': 'user/city',
@@ -1613,6 +1625,7 @@ export const RouteService = Object.freeze(
   /** @type {const} */ ({
     'user': 'Users',
     'user/password': 'Users',
+    'user/chatapp_employee_id': 'Users',
     'user/role': 'Users',
     'user/city': 'Users',
     'user/cities': 'Users',
@@ -1748,6 +1761,7 @@ export const ServiceRoutes = Object.freeze(
     'Users': [
       'user',
       'user/password',
+      'user/chatapp_employee_id',
       'user/role',
       'user/city',
       'user/cities',
