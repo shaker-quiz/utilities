@@ -100,6 +100,7 @@ export const Route = /** @type {const} */ ({
   'participant': 'participant',
   'participant/channel': 'participant/channel',
   'participant/mailing': 'participant/mailing',
+  'participants/count': 'participants/count',
   'participants/channel/mailing/message': 'participants/channel/mailing/message',
   'telegram/webhook': 'telegram/webhook',
   'telegram/registration': 'telegram/registration',
