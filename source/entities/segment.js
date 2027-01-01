@@ -653,6 +653,16 @@ export const Segments = /** @type {const} */ ([
     kind: 'Aggregation',
   }),
   /** @type {const} */ ({
+    key: 'count',
+    alias: '',
+    cardinality: '1',
+    singular: 'count',
+    plural: 'counts',
+    service: null,
+    pattern: null,
+    kind: 'Aggregation',
+  }),
+  /** @type {const} */ ({
     key: 'mailing',
     alias: '',
     cardinality: '1',
